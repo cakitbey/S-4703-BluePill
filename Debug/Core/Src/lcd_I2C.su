@@ -1,0 +1,6 @@
+../Core/Src/lcd_I2C.c:14:6:lcd_nibble	32	static
+../Core/Src/lcd_I2C.c:24:6:lcd_cmd	16	static
+../Core/Src/lcd_I2C.c:30:6:lcd_data	16	static
+../Core/Src/lcd_I2C.c:36:6:lcd_init	8	static
+../Core/Src/lcd_I2C.c:52:6:lcd_print	16	static
+../Core/Src/lcd_I2C.c:60:6:lcd_goto	16	static

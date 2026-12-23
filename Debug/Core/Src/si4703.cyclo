@@ -1,0 +1,5 @@
+../Core/Src/si4703.c:17:6:si4703_reset	1
+../Core/Src/si4703.c:41:6:si4703_read	3
+../Core/Src/si4703.c:54:6:si4703_write	2
+../Core/Src/si4703.c:66:6:si4703_init	1
+../Core/Src/si4703.c:83:6:si4703_tune	1
